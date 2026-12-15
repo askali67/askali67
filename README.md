@@ -1,16 +1,17 @@
-## Hi there 👋
+# askali67 — StudioQA67 · Test logiciel QA
 
-<!--
-**askali67/askali67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Testeur QA manuel basé en France. Je teste des applications web et mobiles
+et je livre des rapports de bugs clairs et reproductibles : étapes, résultat
+attendu / obtenu, captures et vidéos à l'appui.
 
-Here are some ideas to get you started:
+## Ce que je fais
+- Tests fonctionnels manuels (parcours utilisateur, cas limites, erreurs)
+- Tests d'utilisabilité commentés (think-aloud, écran + voix)
+- Rapports de bugs structurés, prêts à être corrigés
+- Environnement : macOS (Chrome, Firefox, Safari) + iPhone (Safari)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio
+- Rapport QA — SauceDemo : 12 cas de test fonctionnels sur un e-commerce de démonstration (publication en préparation)
+
+## Contact
+Disponible pour des missions de test ponctuelles ou récurrentes.
